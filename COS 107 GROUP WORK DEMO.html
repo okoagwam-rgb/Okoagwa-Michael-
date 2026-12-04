@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<head>
+  <title>COS 107 SOFTWARE ENGINEERING GROUP D Sub Group 4</title>
+</head>
+<body>
+
+  <header>
+    <h1> COS 107 SOFTWARE ENGINEERING GROUP D Sub Group 4 GROUP WORK</h1>
+    
+    <h2> This Work is presented by the following Persons :</h2>
+    <p> Okumagba Christabell      ---    26/2271 </p>
+    <p> Okunowo Jamal Seyifunmi   ---      26/0651 </p>
+    <p> Okike Ogechukwu Emmanuel  ---         26/0779 </p>
+    <p> Okwuoha Anthony Chinaemerem  ---          26/1885 </p>
+    <p> Okoagwa Michael Osebhulimen  ---          26/0240 </p>
+    <p> Okeke Lottana Henry    ---   26/1753 </p>
+    <p> Okogba Oyintare Love     ---   26/1277 </p>
+    <p> Onoru David-Kester      ---   26/1691 </p>
+    <p> Okeowo Oluwadabira     --- 26/0699 </p>
+    <p> Okesanya Iseoluwa Daniel-Johnson       ---  26/0324 </p>
+    <p> Okpagi Allison      --- 26/0249 </p>
+    <h3>This page is a demonstration of lists, internal links, forms, tables, semantic tags, and HTML entities.</h3>
+  </header>
+
+  <nav>
+    <h2>Page Navigation</h2>
+    <ul>
+      <li><a href="#lists">HTML Lists</a></li>
+      <li><a href="#internal-links">Internal Links</a></li>
+      <li><a href="#form">HTML Form</a></li>
+      <li><a href="#table">HTML Table</a></li>
+      <li><a href="#entities">HTML Entities</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="lists">
+      <h2>1. Ordered List and Unordered List</h2>
+      <p>An ordered list uses numbers. An unordered list uses bullet points.</p>
+
+      <h3>Ordered List</h3>
+      <ol>
+        <li>Power your PC.</li>
+        <li>Open a text editor.</li>
+        <li>Write your HTML code.</li>
+        <li>Save the file with the .html extension.</li>
+        <li>Open it in a web browser.</li>
+      </ol>
+
+      <h3>Unordered List</h3>
+      <ul>
+        <li>A Computer</li>
+        <li>A Text Editor E.g Notepad or VScode</li>
+        <li>A Web Browser</li>
+        <li>A Notebook</li>
+      </ul>
+    </section>
+
+    <section id="internal-links">
+      <h2>2. Internal Linking with the ID Attribute</h2>
+      <p><a href="#form">Go to the registration form</a></p>
+      <p>The link uses <code>href="#form"</code>, and the form section uses <code>id="form"</code>.</p>
+    </section>
+
+    <section id="form">
+      <h2>3, 4 and 5. Form, Text Area and Drop-down List</h2>
+
+      <form action="#form" method="get">
+        <p>
+          <label for="name">Full Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="password">Password:</label><br>
+          <input type="password" id="password" name="password" required>
+        </p>
+
+        <p>
+          <label for="date">Date of Birth:</label><br>
+          <input type="date" id="date" name="date">
+        </p>
+
+        <p>
+          <label for="phone">Phone Number:</label><br>
+          <input type="phone" id="phone" name="phone">
+        </p>
+
+
+        <p>
+          <label for="course">Choose a Course:</label><br>
+          <select id="course" name="course">
+            <option value="">-- Select a course --</option>
+            <option value="software engineering">Software Engineering</option>
+            <option value="computer science">Computer Science</option>
+            <option value="cyber security">Cyber Security</option>
+            <option value ="information technology">Information Technology</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="message">Write a Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="40"
+            placeholder="Write your message here"></textarea>
+        </p>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section id="table">
+      <h2>6. HTML Table</h2>
+
+      <table border="1">
+        <caption>Software Engineering Group D Class Schedule</caption>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Topic</th>
+            <th>Time</th>
+            <th>Location</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>COS 107</td>
+            <td>11:00 AM</td>
+            <td>New (New) Horizon</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>PHY 107</td>
+            <td>3:00 PM</td>
+            <td>B106 (SAT Building)</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>GST 105</td>
+            <td>7:00 AM</td>
+            <td>Sapphire Activity Hall</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="semantic">
+      <h2>7. Semantic Tags</h2>
+
+      <article>
+        <h3>Why Semantic Tags Matter</h3>
+        <p>
+          This page uses semantic tags such as <code>header</code>,
+          <code>nav</code>, <code>main</code>, <code>section</code>,
+          <code>article</code>, and <code>footer</code>.
+        </p>
+      </article>
+    </section>
+
+    <section id="entities">
+      <h2>8. HTML Characters and Entities</h2>
+      <p><code>&amp;lt;</code> displays: &lt;</p>
+      <p><code>&amp;gt;</code> displays: &gt;</p>
+      <p><code>&amp;amp;</code> displays: &amp;</p>
+      <p><code>&amp;copy;</code> displays: &copy;</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; COS 107 Software Engineering Group D Sub Group 4</p>
+  </footer>
+
+</body>
+</html>
